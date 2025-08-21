@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing Proposal - The Wateridge Group</title>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Lato:wght@300;400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', 'Open Sans', sans-serif;
+            background-color: #FFFFFF;
+            color: #114955;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 30px;
+            background: linear-gradient(135deg, #F4FDFF 0%, #FFFFFF 50%, #FCEFEA 100%);
+            min-height: 100vh;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding: 30px;
+            background-color: #FFFFFF;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(17, 73, 85, 0.08);
+        }
+        
+        .brand-name {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 28px;
+            color: #114955;
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+        
+        .tagline {
+            font-family: 'Lato', sans-serif;
+            font-weight: 300;
+            color: #114955;
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+        
+        .proposal-title {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 24px;
+            color: #114955;
+            margin-bottom: 10px;
+        }
+        
+        .client-name {
+            font-family: 'Lato', sans-serif;
+            font-weight: 400;
+            color: #114955;
+            font-size: 18px;
+        }
+        
+        h2 {
+            font-family: 'Lato', sans-serif;
+            font-weight: 700;
+            font-size: 20px;
+            color: #114955;
+            margin: 35px 0 20px 0;
+            border-bottom: 2px solid #E0F1F4;
+            padding-bottom: 8px;
+        }
+        
+        h3 {
+            font-family: 'Lato', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: #114955;
+            margin: 25px 0 12px 0;
+        }
+        
+        .partnership-model {
+            background-color: #E0F1F4;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border-left: 4px solid #114955;
+        }
+        
+        .partnership-model h3 {
+            margin-top: 0;
+            font-size: 18px;
+        }
+        
+        .phases {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+        
+        .phase {
+            background-color: #FFFFFF;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #F5F5F5;
+            box-shadow: 0 2px 10px rgba(17, 73, 85, 0.05);
+        }
+        
+        .phase.phase-4 {
+            background: linear-gradient(135deg, #F4FDFF 0%, #E0F1F4 100%);
+            border: 1px solid #F5F5F5;
+        }
+        
+        .phase h4 {
+            font-family: 'Lato', sans-serif;
+            font-weight: 700;
+            color: #114955;
+            font-size: 14px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .phase ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .phase li {
+            margin-bottom: 8px;
+            padding-left: 15px;
+            position: relative;
+            font-size: 13px;
+        }
+        
+        .phase li::before {
+            content: "•";
+            color: #F0C4B8;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        
+        .deliverable {
+            background-color: #FCEFEA;
+            padding: 12px;
+            border-radius: 6px;
+            margin-top: 12px;
+            font-weight: 500;
+            font-size: 13px;
+        }
+        
+        .phase-4 .deliverable {
+            background-color: rgba(252, 239, 234, 0.8);
+            border: 1px solid #F0C4B8;
+        }
+        
+        .investment-table {
+            background-color: #FFFFFF;
+            border-radius: 8px;
+            overflow: hidden;
+            margin: 25px 0;
+            box-shadow: 0 2px 15px rgba(17, 73, 85, 0.08);
+        }
+        
+        .investment-table table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        .investment-table th {
+            background-color: #114955;
+            color: #FFFFFF;
+            padding: 15px;
+            font-family: 'Lato', sans-serif;
+            font-weight: 700;
+            font-size: 14px;
+            text-align: left;
+        }
+        
+        .investment-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #F5F5F5;
+            font-size: 13px;
+        }
+        
+        .investment-table tr:nth-child(even) {
+            background-color: #F4FDFF;
+        }
+        
+        .roi-section {
+            background: linear-gradient(135deg, #E0F1F4 0%, #F4FDFF 100%);
+            padding: 25px;
+            border-radius: 8px;
+            margin: 25px 0;
+            text-align: center;
+        }
+        
+        .roi-highlight {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 18px;
+            color: #114955;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .result-item {
+            background-color: #FFFFFF;
+            padding: 15px;
+            border-radius: 6px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(17, 73, 85, 0.05);
+        }
+        
+        .result-number {
+            font-family: 'Lato', sans-serif;
+            font-weight: 700;
+            font-size: 18px;
+            color: #114955;
+            display: block;
+        }
+        
+        .result-label {
+            font-size: 11px;
+            color: #114955;
+            margin-top: 5px;
+        }
+        
+        .success-indicators {
+            background-color: #FCEFEA;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 25px 0;
+        }
+        
+        .success-indicators ul {
+            list-style: none;
+            padding-left: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+        }
+        
+        .success-indicators li {
+            padding-left: 20px;
+            position: relative;
+            font-size: 13px;
+        }
+        
+        .success-indicators li::before {
+            content: "✓";
+            color: #114955;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        
+        .cta-section {
+            background-color: #114955;
+            color: #FFFFFF;
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            margin-top: 40px;
+        }
+        
+        .cta-title {
+            font-family: 'Libre Baskerville', serif;
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+        
+        .cta-button {
+            background-color: #F0C4B8;
+            color: #114955;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            margin-top: 15px;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+        
+        .cta-button:hover {
+            background-color: #FFFFFF;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(240, 196, 184, 0.4);
+        }
+        
+        .divider {
+            height: 1px;
+            background-color: #F5F5F5;
+            margin: 30px 0;
+        }
+        
+        .strategic-note {
+            font-style: italic;
+            color: #114955;
+            font-size: 13px;
+            text-align: center;
+            margin: 20px 0;
+            opacity: 0.8;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px 15px;
+            }
+            
+            .phases {
+                grid-template-columns: 1fr;
+            }
+            
+            .investment-table {
+                font-size: 12px;
+            }
+            
+            .investment-table th,
+            .investment-table td {
+                padding: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="brand-name">Tiffany Whalen | TK & Co. Marketing</div>
+            <div class="tagline">Clarity + Conversions</div>
+            <div class="proposal-title">Marketing Proposal</div>
+            <div class="client-name">The Wateridge Group</div>
+        </div>
+
+        <div class="partnership-model">
+            <h3>Partnership Model</h3>
+            <p><strong>Serve as Fractional CMO & Product Marketer</strong> providing strategic blueprints, frameworks, and playbooks to create scalable marketing systems that deliver measurable results. Built to perform.</p>
+        </div>
+
+        <h2>Strategic Framework</h2>
+        
+        <div class="phases">
+            <div class="phase">
+                <h4>Phase 1: Discover & Diagnose</h4>
+                <p style="font-size: 12px; margin-bottom: 10px; color: #114955; opacity: 0.7;">Weeks 1-3</p>
+                <ul>
+                    <li>Audit current lead funnels</li>
+                    <li>Establish data intelligence foundation</li>
+                    <li>Map buyer/seller journey + conversion points</li>
+                </ul>
+                <div class="deliverable">
+                    <strong>Deliverable:</strong> Comprehensive Audit Report
+                </div>
+            </div>
+            
+            <div class="phase">
+                <h4>Phase 2: Strategy & Build</h4>
+                <p style="font-size: 12px; margin-bottom: 10px; color: #114955; opacity: 0.7;">Weeks 4-8</p>
+                <ul>
+                    <li>Referral + repeat business system</li>
+                    <li>Homeowner database growth engine</li>
+                    <li>Multi-channel nurture flows</li>
+                </ul>
+                <div class="deliverable">
+                    <strong>Deliverables:</strong> Strategy + Roadmap + Build
+                </div>
+            </div>
+            
+            <div class="phase">
+                <h4>Phase 3: Launch & Optimize</h4>
+                <p style="font-size: 12px; margin-bottom: 10px; color: #114955; opacity: 0.7;">Weeks 8-10</p>
+                <ul>
+                    <li>Performance tracking dashboard</li>
+                    <li>A/B testing strategy + launch</li>
+                    <li>Optimization playbook</li>
+                </ul>
+                <div class="deliverable">
+                    <strong>Deliverable:</strong> Comprehensive Success Guide
+                </div>
+            </div>
+            
+            <div class="phase phase-4">
+                <h4>Phase 4: Partnership & Growth</h4>
+                <p style="font-size: 12px; margin-bottom: 10px; color: #114955; opacity: 0.7;">Ongoing</p>
+                <ul>
+                    <li>Protect marketing investment</li>
+                    <li>Monthly / quarterly performance reviews</li>
+                    <li>Continuous testing & system optimizations</li>
+                </ul>
+                <div class="deliverable">
+                    <strong>Flex Parameters:</strong> Tailored to growth needs
+                </div>
+            </div>
+        </div>
+
+        <h2>Investment Options</h2>
+        
+        <div class="investment-table">
+            <table>
+                <thead>
+                    <tr>
+                        <th></th>
+                        <th>Full Scope Plan</th>
+                        <th>Budget-Friendly Plan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Timeline</strong></td>
+                        <td>8-10 weeks</td>
+                        <td>8 weeks</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Hours</strong></td>
+                        <td>200-250 hrs</td>
+                        <td>160 hrs</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Investment</strong></td>
+                        <td>$23,800 - $29,750</td>
+                        <td>$19,040</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Focus</strong></td>
+                        <td>Complete system build-out</td>
+                        <td>Referrals & repeats foundation</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="strategic-note">
+            Payment schedule: Milestone-based with 7-day terms
+        </div>
+
+        <h2>ROI Projection</h2>
+        
+        <div class="roi-section">
+            <div class="roi-highlight">Built for Long-Term Growth 📈</div>
+            <p>Average listing price: <strong>~$577,521</strong></p>
+            <p>Potential commission per client: <strong>$17,325+</strong> (3% rate)</p>
+            <p style="margin-top: 15px; font-weight: 500;">Goal: Secure multiple additional clients + future-proof through improved, scalable systems</p>
+        </div>
+
+        <h2>Proven Results</h2>
+        <p style="margin-bottom: 15px; font-weight: 500;">BiggerPockets Property Management Finder Success:</p>
+        
+        <div class="results-grid">
+            <div class="result-item">
+                <span class="result-number">+87%</span>
+                <div class="result-label">Lead Generation</div>
+            </div>
+            <div class="result-item">
+                <span class="result-number">+89%</span>
+                <div class="result-label">Conversion Rate</div>
+            </div>
+            <div class="result-item">
+                <span class="result-number">+15%</span>
+                <div class="result-label">Average Order Value</div>
+            </div>
+            <div class="result-item">
+                <span class="result-number">$174K</span>
+                <div class="result-label">Additional Annual Revenue</div>
+            </div>
+        </div>
+
+        <h2>Success Indicators</h2>
+        
+        <div class="success-indicators">
+            <ul>
+                <li>Increased referral rate and past client reactivations</li>
+                <li>Growth in local homeowner database</li>
+                <li>Improved engagement and response rates</li>
+                <li>Enhanced conversion rates and reduced funnel drop-off</li>
+            </ul>
+        </div>
+
+        <div class="cta-section">
+            <div class="cta-title">Ready to Build a Scalable Revenue-Generating Machine?</div>
+            <p>Let's discuss which plan aligns best with your immediate goals and budget.</p>
+            <p>Contact Tiffany to get started.</p>
+            <a href="mailto:tiffany.j.whalen@gmail.com" class="cta-button">Get Started</a>
+        </div>
+    </div>
+</body>
+</html>
